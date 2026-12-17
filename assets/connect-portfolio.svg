@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="174" viewBox="0 0 440 174" font-family="Chicago, ChicagoFLF, Geneva, Monaco, 'Courier New', monospace" shape-rendering="crispEdges">
+<defs>
+<pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#fff"/><rect width="1" height="1" fill="#000"/></pattern>
+<pattern id="stripes" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="3" fill="#fff"/><rect width="4" height="1" fill="#000"/></pattern>
+<pattern id="dither" width="2" height="2" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="#fff"/><rect width="1" height="1" fill="#000"/><rect x="1" y="1" width="1" height="1" fill="#000"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="url(#dots)"/>
+<g>
+<rect x="12" y="12" width="424" height="152" fill="#000"/>
+<rect x="8" y="8" width="424" height="152" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="10" y="10" width="420" height="18" fill="url(#stripes)"/>
+<line x1="8" y1="30" x2="432" y2="30" stroke="#000" stroke-width="2"/>
+<rect x="113.5" y="10" width="213" height="18" fill="#fff"/>
+<text x="220.0" y="24" font-size="13" font-weight="bold" text-anchor="middle">Connect  -  Portfolio</text>
+<rect x="17" y="13" width="12" height="12" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="411" y="13" width="12" height="12" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="414" y="16" width="6" height="6" fill="none" stroke="#000" stroke-width="1"/>
+
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-5;0,0" dur="2s" repeatCount="indefinite"/>
+<circle cx="72" cy="90" r="32" fill="#fff" stroke="#000" stroke-width="4"/>
+<ellipse cx="72" cy="90" rx="14" ry="32" fill="none" stroke="#000" stroke-width="3"><animate attributeName="rx" values="14;4;14" dur="3s" repeatCount="indefinite"/></ellipse>
+<line x1="40" y1="90" x2="104" y2="90" stroke="#000" stroke-width="3"/><line x1="46" y1="74" x2="98" y2="74" stroke="#000" stroke-width="2"/><line x1="46" y1="106" x2="98" y2="106" stroke="#000" stroke-width="2"/></g>
+<text x="130" y="78" font-size="22" font-weight="bold">Portfolio</text>
+<text x="130" y="100" font-size="13">See my work</text>
+<rect x="128" y="108" width="104" height="32" rx="10" fill="none" stroke="#000" stroke-width="3"><animate attributeName="stroke-width" values="3;1;3" dur="1.6s" repeatCount="indefinite"/></rect>
+<rect x="132" y="111" width="96" height="26" rx="7" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="180" y="129" font-size="13" font-weight="bold" text-anchor="middle">Open</text>
+</g>
+</svg>

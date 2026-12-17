@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" font-family="Chicago, ChicagoFLF, Geneva, Monaco, 'Courier New', monospace" shape-rendering="crispEdges">
+<defs>
+<pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#fff"/><rect width="1" height="1" fill="#000"/></pattern>
+<pattern id="stripes" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="3" fill="#fff"/><rect width="4" height="1" fill="#000"/></pattern>
+<pattern id="dither" width="2" height="2" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="#fff"/><rect width="1" height="1" fill="#000"/><rect x="1" y="1" width="1" height="1" fill="#000"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="url(#dots)"/>
+<g>
+<rect x="12" y="12" width="880" height="230" fill="#000"/>
+<rect x="8" y="8" width="880" height="230" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="10" y="10" width="876" height="18" fill="url(#stripes)"/>
+<line x1="8" y1="30" x2="888" y2="30" stroke="#000" stroke-width="2"/>
+<rect x="355.0" y="10" width="186" height="18" fill="#fff"/>
+<text x="448.0" y="24" font-size="13" font-weight="bold" text-anchor="middle">What I&#x27;m Up To.txt</text>
+<rect x="17" y="13" width="12" height="12" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="867" y="13" width="12" height="12" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="870" y="16" width="6" height="6" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="870" y="31" width="16" height="205" fill="url(#dither)"/>
+<line x1="870" y1="31" x2="870" y2="238" stroke="#000" stroke-width="2"/>
+<rect x="871" y="31" width="16" height="16" fill="#fff" stroke="#000" stroke-width="1"/><path d="M879 35 l5 8 h-10 z" fill="#000"/>
+<rect x="871" y="221" width="16" height="16" fill="#fff" stroke="#000" stroke-width="1"/><path d="M879 232 l5 -8 h-10 z" fill="#000"/>
+<rect x="871" y="48" width="16" height="34" fill="#fff" stroke="#000" stroke-width="2"><animate attributeName="y" values="48;186;48" dur="14s" repeatCount="indefinite"/></rect>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-6;0,0" dur="2.4s" repeatCount="indefinite"/>
+<circle cx="110" cy="126" r="46" fill="#fff" stroke="#000" stroke-width="4"/>
+<rect x="92" y="110" width="7" height="14" fill="#000"><animate attributeName="height" values="14;14;2;14" keyTimes="0;0.9;0.94;1" dur="4s" repeatCount="indefinite"/><animate attributeName="y" values="110;110;122;110" keyTimes="0;0.9;0.94;1" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="121" y="110" width="7" height="14" fill="#000"><animate attributeName="height" values="14;14;2;14" keyTimes="0;0.9;0.94;1" dur="4s" repeatCount="indefinite"/><animate attributeName="y" values="110;110;122;110" keyTimes="0;0.9;0.94;1" dur="4s" repeatCount="indefinite"/></rect>
+<path d="M84 136 Q110 164 136 136" fill="none" stroke="#000" stroke-width="4"/>
+<rect x="76" y="134" width="6" height="3" fill="#000"/><rect x="138" y="134" width="6" height="3" fill="#000"/></g><path d="M48 65 L51.3 72.7 L59 76 L51.3 79.3 L48 87 L44.7 79.3 L37 76 L44.7 72.7 Z" fill="#000"><animate attributeName="opacity" values="1;0.1;1" dur="1.2s" begin="0.0s" repeatCount="indefinite"/></path><path d="M174 74 L176.4 79.6 L182 82 L176.4 84.4 L174 90 L171.6 84.4 L166 82 L171.6 79.6 Z" fill="#000"><animate attributeName="opacity" values="1;0.1;1" dur="1.6s" begin="0.35s" repeatCount="indefinite"/></path><path d="M180 144 L183.6 152.4 L192 156 L183.6 159.6 L180 168 L176.4 159.6 L168 156 L176.4 152.4 Z" fill="#000"><animate attributeName="opacity" values="1;0.1;1" dur="2.0s" begin="0.7s" repeatCount="indefinite"/></path><path d="M44 163 L46.1 167.9 L51 170 L46.1 172.1 L44 177 L41.9 172.1 L37 170 L41.9 167.9 Z" fill="#000"><animate attributeName="opacity" values="1;0.1;1" dur="1.2s" begin="1.0499999999999998s" repeatCount="indefinite"/></path><path d="M110 50 L111.8 54.2 L116 56 L111.8 57.8 L110 62 L108.2 57.8 L104 56 L108.2 54.2 Z" fill="#000"><animate attributeName="opacity" values="1;0.1;1" dur="1.6s" begin="1.4s" repeatCount="indefinite"/></path><path d="M204 44 L206.1 48.9 L211 51 L206.1 53.1 L204 58 L201.9 53.1 L197 51 L201.9 48.9 Z" fill="#000"></path><text x="224" y="56" font-size="15">Currently learning Flutter &amp; building new projects :)</text><path d="M204 84 L206.1 88.9 L211 91 L206.1 93.1 L204 98 L201.9 93.1 L197 91 L201.9 88.9 Z" fill="#000"></path><text x="224" y="96" font-size="15">Working on magical web apps, AI tools, and cozy games. Always</text><text x="224" y="120" font-size="15">building sites with aesthetic vibes.</text><path d="M204 148 L206.1 152.9 L211 155 L206.1 157.1 L204 162 L201.9 157.1 L197 155 L201.9 152.9 Z" fill="#000"></path><text x="224" y="160" font-size="15">Gamer at heart - into Honkai: Star Rail, Detroit: Become Human,</text><text x="224" y="184" font-size="15">Hogwarts Legacy, and others</text>
+</g>
+</svg>

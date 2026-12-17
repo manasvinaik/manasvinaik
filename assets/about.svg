@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="216" viewBox="0 0 900 216" font-family="Chicago, ChicagoFLF, Geneva, Monaco, 'Courier New', monospace" shape-rendering="crispEdges">
+<defs>
+<pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#fff"/><rect width="1" height="1" fill="#000"/></pattern>
+<pattern id="stripes" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="3" fill="#fff"/><rect width="4" height="1" fill="#000"/></pattern>
+<pattern id="dither" width="2" height="2" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="#fff"/><rect width="1" height="1" fill="#000"/><rect x="1" y="1" width="1" height="1" fill="#000"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="url(#dots)"/>
+<g>
+<rect x="12" y="12" width="880" height="196" fill="#000"/>
+<rect x="8" y="8" width="880" height="196" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="10" y="10" width="876" height="18" fill="url(#stripes)"/>
+<line x1="8" y1="30" x2="888" y2="30" stroke="#000" stroke-width="2"/>
+<rect x="382.0" y="10" width="132" height="18" fill="#fff"/>
+<text x="448.0" y="24" font-size="13" font-weight="bold" text-anchor="middle">About Me.txt</text>
+<rect x="17" y="13" width="12" height="12" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="867" y="13" width="12" height="12" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="870" y="16" width="6" height="6" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="870" y="31" width="16" height="171" fill="url(#dither)"/>
+<line x1="870" y1="31" x2="870" y2="204" stroke="#000" stroke-width="2"/>
+<rect x="871" y="31" width="16" height="16" fill="#fff" stroke="#000" stroke-width="1"/><path d="M879 35 l5 8 h-10 z" fill="#000"/>
+<rect x="871" y="187" width="16" height="16" fill="#fff" stroke="#000" stroke-width="1"/><path d="M879 198 l5 -8 h-10 z" fill="#000"/>
+<rect x="871" y="48" width="16" height="34" fill="#fff" stroke="#000" stroke-width="2"><animate attributeName="y" values="48;152;48" dur="14s" repeatCount="indefinite"/></rect>
+<text x="40" y="58" font-size="17" font-weight="bold">A developer, designer, and student</text><text x="40" y="94" font-size="15">I like to bring ideas to life with code and a touch of magic ✦</text><text x="40" y="130" font-size="15">Currently a Computer Engineering college student based in India who loves to design</text><text x="40" y="154" font-size="15">and develop creative solutions that blend functionality with aesthetic.</text>
+</g>
+</svg>
