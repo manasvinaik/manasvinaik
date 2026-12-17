@@ -1,16 +1,10 @@
 <p align="center">
   <img src="assets/header.svg" alt="Hi, I'm Manasvi Naik - Developer, Designer, Student" width="100%">
-</p>
 
-<p align="center">
   <img src="assets/about.svg" alt="About me" width="100%">
-</p>
 
-<p align="center">
   <img src="assets/tools.svg" alt="Tools I've worked with" width="100%">
-</p>
 
-<p align="center">
   <img src="assets/upto.svg" alt="What I'm up to" width="100%">
 </p>
 
